@@ -21,7 +21,7 @@ Postup:
 
 5.V príkazovom riadku zapnúť Apache Tomcat. Napr. vo Windowse príkazom: catalina.bat start
 
-Po vykonaní všetkých bodov si môžeme overiť, či aplikácia funguje tým, že do prehliadača dáme "localhost:8080/fbsREST/". Mala by sa načítať stránka s textom "Application faersREST is working!".
+Po vykonaní všetkých bodov si môžeme overiť, či aplikácia funguje tým, že do prehliadača dáme "localhost:8080/fbREST/". Mala by sa načítať stránka s textom "Application fbREST is working!".
 
 Je možné si overiť funkčnosť requestov REST služieb napr.cez Postman-a, alebo aj normálne v prehliadači .
 

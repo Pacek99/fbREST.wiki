@@ -25,8 +25,7 @@ Po vykonaní všetkých bodov si môžeme overiť, či aplikácia funguje tým, 
 
 Je možné si overiť funkčnosť requestov REST služieb napr.cez Postman-a, alebo aj normálne v prehliadači .
 
-Popis jednotlivých REST služieb:
+Popis jednotlivých REST služieb pre požadované funkcie je v súbore "resty.rar" v repozitári projektu.
 
-táto časť bue doplnéná po otestování REST služieb na serveri.
-
+Ostatné **"pomocné"** resty, ktoré nie sú pre projekt potrebné alé sú naprogramované sú v súbore "PomocnyResource.java".
 

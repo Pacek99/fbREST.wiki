@@ -7,7 +7,10 @@ Systémové požiadavky:
 Link na Github projektu:
 * https://github.com/Pacek99/fbREST
 
-Poznámka: Pre fungovanie tejto časti je potrebné už mať vytvorenú požadovanú databázu na MySQL a zároveň aj ElasticSearch.
+**Poznámka:** Pre fungovanie tejto časti je potrebné už mať vytvorenú požadovanú databázu na MySQL a zároveň aj ElasticSearch.
+
+**Poznámka:** Pre zmenu access tokenu je treba ho prepísať v súbore https://github.com/Pacek99/fbREST/blob/master/src/main/java/com/mycompany/fbrest/services/GraphAPIService.java
+na riadku č. 80
 
 Postup:
 
@@ -25,7 +28,9 @@ Po vykonaní všetkých bodov si môžeme overiť, či aplikácia funguje tým, 
 
 Je možné si overiť funkčnosť requestov REST služieb napr.cez Postman-a, alebo aj normálne v prehliadači .
 
-Popis jednotlivých REST služieb pre požadované funkcie je v súbore "resty.rar" v repozitári projektu.
+
+Popis jednotlivých REST služieb pre požadované funkcie je v súbore **"resty.rar"** v repozitári projektu.
 
 Ostatné **"pomocné"** resty, ktoré nie sú pre projekt potrebné alé sú naprogramované sú v súbore "PomocnyResource.java".
+
 
